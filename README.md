@@ -61,8 +61,8 @@ Open `.env` and edit:
 
 ```env
 EMAIL_SENDER=your_gmail@gmail.com
-EMAIL_PASSWORD=abcd efgh ijkl mnop     # 16-char Gmail App Password (no spaces needed)
-EMAIL_RECIPIENT=dhirajgupta48@gmail.com
+EMAIL_PASSWORD=xxxxxxxxxxx     # 16-char Gmail App Password (no spaces needed)
+EMAIL_RECIPIENT=your_gmail@gmail.com
 
 LINKEDIN_EMAIL=your_linkedin@email.com
 LINKEDIN_PASSWORD=your_linkedin_password
